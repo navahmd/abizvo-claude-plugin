@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "abizvo": {
+      "type": "http",
+      "url": "https://api.abizvo.com/mcp"
+    }
+  }
+}
