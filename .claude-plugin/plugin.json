@@ -8,6 +8,7 @@
     "url": "https://abizvo.com"
   },
   "homepage": "https://abizvo.com/help/connected-ai",
+  "privacyPolicyUrl": "https://abizvo.com/privacy#ai-assistants",
   "repository": "https://github.com/navahmd/abizvo-claude-plugin",
   "license": "MIT",
   "keywords": [

@@ -33,8 +33,8 @@ A tutoring or education business can keep records about its students, many of
 them children. Claude can read a student's name, grade, school, classes,
 attendance and marks, and their guardians' names — never a date of birth,
 notes or contact details. Abizvo holds these records for the business and does
-not sell them, use them for advertising or train AI models on them. See
-https://abizvo.com/privacy#student-records.
+not sell them, use them for advertising or train AI models on them. See the student records section of the privacy policy:
+https://abizvo.com/privacy#student-records
 
 ## Before you connect
 
