@@ -1,7 +1,7 @@
 {
   "name": "abizvo",
-  "version": "1.0.0",
-  "description": "Read your Abizvo business — schedule, customers, quotes, jobs, stock, sales — and draft quotes, invoices, contracts and follow-ups that wait for your approval in Abizvo.",
+  "version": "1.1.0",
+  "description": "Read your Abizvo business and have Claude send, publish, change or delete records (quotes, invoices, contracts, messages, website pages) — each only after a person approves it in Abizvo.",
   "author": {
     "name": "Abizvo Inc.",
     "email": "support@abizvo.com",

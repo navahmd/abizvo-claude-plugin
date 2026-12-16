@@ -10,9 +10,31 @@ to use it well.
 
 - Reads the business you sign in to: schedule, customers, leads, quotes, jobs,
   invoices, stock, website, reviews and reports.
-- Drafts quotes, invoices, contracts, messages, purchase orders and follow-ups.
-  Every change is a proposal that waits under **Approvals** in Abizvo
-  (https://abizvo.com/app/approvals) until a person with the right role accepts it.
+- Drafts the next step as a proposal that waits under **Approvals** in Abizvo
+  (https://abizvo.com/app/approvals). Nothing is sent, published, changed or
+  deleted until a person with the right role approves it.
+
+## What its tools can do, once a person approves
+
+- **Send** quotes, invoices and contracts for signature; messages to customers,
+  leads and students' guardians; review and survey requests.
+- **Publish** website pages, project showcases and client galleries.
+- **Create and change** quotes, invoices, contracts, jobs, products, prices,
+  purchase orders, bills and other business records, and run one of the
+  business's own workflows.
+- **Cancel, archive or delete** quotes and contracts.
+
+No tool takes a payment, moves money, deletes a customer or changes who has
+access.
+
+## Children's records
+
+A tutoring or education business can keep records about its students, many of
+them children. Claude can read a student's name, grade, school, classes,
+attendance and marks, and their guardians' names — never a date of birth,
+notes or contact details. Abizvo holds these records for the business and does
+not sell them, use them for advertising or train AI models on them. See
+https://abizvo.com/privacy#student-records.
 
 ## Before you connect
 
